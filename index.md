@@ -6,7 +6,7 @@ Did the NFL Fix the Kickoff?
 
 For years, the kickoff was the NFL's most dangerous and least exciting play. Players sprinted 40+ yards and collided at full speed, and most kicks sailed through the end zone for a touchback anyway. By 2023, only about one kickoff in five was returned.
 
-In 2024 the league tried to fix both problems at once with the **dynamic kickoff**: both teams line up just a few yards apart, so players can't build up the same speed before contact. The league then adjusted the rule twice more. We used NFL play-by-play data to see what each version actually changed.
+In 2024 the league tried to fix both problems at once with the dynamic kickoff: both teams line up just a few yards apart, so players can't build up the same speed before contact. The league then adjusted the rule twice more. We used NFL play-by-play data to see what each version actually changed.
 
 | Season | Rule | What changed |
 | --- | --- | --- |
