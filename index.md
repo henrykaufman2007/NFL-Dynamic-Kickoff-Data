@@ -1,5 +1,5 @@
 ---
-title: Did the NFL Fix the Kickoff?
+Did the NFL Fix the Kickoff?
 ---
 
 *By Henry Kaufman and Cooper Wyngarden*
@@ -100,5 +100,3 @@ The dynamic kickoff did what the NFL wanted it to do, but mostly because of one 
 ---
 
 **Read the full analysis:** [Analysis notebook](NFL_KICKOFFS_FINAL_PROJECT.ipynb) · [Download the data](data/kickoffs_clean.csv)
-
-*Data from [nflverse](https://github.com/nflverse) via [nflreadpy](https://github.com/nflverse/nflreadpy). We used Claude (Anthropic) to help plan the project, draft code and draft this page, and the TA Hanri helped us troubleshoot code.*
