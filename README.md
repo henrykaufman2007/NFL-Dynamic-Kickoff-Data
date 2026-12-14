@@ -35,10 +35,10 @@ In 2024 the NFL replaced its traditional kickoff with the "dynamic kickoff," aim
 
 | File / folder | Contents |
 | --- | --- |
-| `nfl_kickoff_analysis.ipynb` | The full analysis notebook: data loading, cleaning, all seven questions and charts |
-| `data/kickoffs_clean.csv` | The cleaned kickoff data (one row per kickoff, 2023–2026) |
-| `assets/` | Chart images and the interactive Sankey diagram used on the project page |
-| `index.md` | The project article shown on the website |
+| nfl_kickoff_analysis.ipynb | The full analysis notebook: data loading, cleaning, all seven questions and charts |
+| data/kickoffs_clean.csv | The cleaned kickoff data (one row per kickoff, 2023–2026) |
+| assets/ | Chart images and the interactive Sankey diagram used on the project page |
+| index.md | The project article shown on the website |
 
 
 The notebook always compares the same completed weeks of every season, so its results update as the 2026 season goes on.
